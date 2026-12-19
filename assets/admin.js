@@ -36,7 +36,7 @@
       if (!r.ok) { $('#loginErro').textContent = r.erro; return; }
       LS.set('gc_tk', r.token); $('#lPass').value = '';
       await entrar(r.token);
-    } catch (err) { $('#loginErro').textContent = 'Sem conexão. Tente de novo.'; }
+    } catch (err) { $('#loginErro').textContent = 'Não foi possível conectar. Verifique a internet e tente de novo em 1 minuto.'; }
     finally { b.disabled = false; b.textContent = 'Entrar'; }
   });
   function sair(silencioso) {
